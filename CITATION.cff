@@ -1,0 +1,27 @@
+# Copyright 2026 Joshua S. Gans and Scott Duke Kominers. All rights reserved.
+# SPDX-License-Identifier: Apache-2.0
+
+cff-version: 1.2.0
+message: >-
+  Please cite the paper below. If you use the Lean formalization,
+  please also cite this repository and the commit you used.
+type: software
+title: "What a Decision Reveals About an Experiment (Lean 4 formalization)"
+repository-code: "https://github.com/scduko/Many-Priors"
+version: "1.0.0"
+authors:
+  - family-names: Gans
+    given-names: Joshua S.
+  - family-names: Kominers
+    given-names: Scott Duke
+license: Apache-2.0
+preferred-citation:
+  type: generic
+  title: "What a Decision Reveals About an Experiment"
+  authors:
+    - family-names: Gans
+      given-names: Joshua S.
+    - family-names: Kominers
+      given-names: Scott Duke
+  year: 2026
+  notes: "December 2026 manuscript"

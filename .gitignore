@@ -1,0 +1,6 @@
+/.lake
+
+# The manuscript and supplement are distributed separately.
+/paper/
+*.tex
+*.pdf

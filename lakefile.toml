@@ -1,0 +1,32 @@
+name = "many-priors"
+version = "1.0.0"
+keywords = ["math", "economics"]
+description = "Lean 4 formalization of \"What a Decision Reveals About an Experiment\" (Gans and Kominers)"
+license = "Apache-2.0"
+licenseFiles = ["LICENSE"]
+defaultTargets = ["EveryPrior", "EveryPriorExamples", "EveryPriorTest"]
+lintDriver = "batteries/runLinter"
+lintDriverArgs = ["EveryPrior", "EveryPriorExamples"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+autoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+linter.style.longLine = true
+
+# MathEconLib pins Mathlib (currently v4.36.0); we inherit that pin through it.
+[[require]]
+name = "matheconlib"
+git = "https://github.com/matheconlib/matheconlib"
+rev = "9c7e56b7468dcde6736b49f83b382cf6d8b6bf5e"
+
+[[lean_lib]]
+name = "EveryPrior"
+
+[[lean_lib]]
+name = "EveryPriorExamples"
+
+[[lean_lib]]
+name = "EveryPriorTest"
